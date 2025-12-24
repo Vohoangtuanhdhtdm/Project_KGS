@@ -1,0 +1,3272 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_72fe92a8b4534102a3f63bdffcb9e877 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_72fe92a8b4534102a3f63bdffcb9e877" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_72fe92a8b4534102a3f63bdffcb9e877 = L.map(
+                "map_72fe92a8b4534102a3f63bdffcb9e877",
+                {
+                    center: [21.07309331875, 105.83075959791665],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_670a999ed089384d7cfbe21ccc164d63 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_670a999ed089384d7cfbe21ccc164d63.addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+            var circle_marker_96ca260cbc27edd9f076cc9072dae00f = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_35d021f4cea75a9842b0f8b5be653c99 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7eb44f3bf96c7446a1491fc9eb7c3998 = $(`<div id="html_7eb44f3bf96c7446a1491fc9eb7c3998" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.6 Tỷ</div>`)[0];
+                popup_35d021f4cea75a9842b0f8b5be653c99.setContent(html_7eb44f3bf96c7446a1491fc9eb7c3998);
+            
+        
+
+        circle_marker_96ca260cbc27edd9f076cc9072dae00f.bindPopup(popup_35d021f4cea75a9842b0f8b5be653c99)
+        ;
+
+        
+    
+    
+            circle_marker_96ca260cbc27edd9f076cc9072dae00f.bindTooltip(
+                `<div>
+                     8.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cdaabed488cb975a564f01d880e139b8 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_fe0847f0ebea9b04ad42e7cad2600c50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b464a69ebac9daef74e0564a1c8b5c07 = $(`<div id="html_b464a69ebac9daef74e0564a1c8b5c07" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 7.5 Tỷ</div>`)[0];
+                popup_fe0847f0ebea9b04ad42e7cad2600c50.setContent(html_b464a69ebac9daef74e0564a1c8b5c07);
+            
+        
+
+        circle_marker_cdaabed488cb975a564f01d880e139b8.bindPopup(popup_fe0847f0ebea9b04ad42e7cad2600c50)
+        ;
+
+        
+    
+    
+            circle_marker_cdaabed488cb975a564f01d880e139b8.bindTooltip(
+                `<div>
+                     7.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb69a7b3877ab4f3f25f83eac592ca40 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_ceda903f34fe6780e3b0178e8d88c0b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0856ca7b916a0041b4c099b453467c94 = $(`<div id="html_0856ca7b916a0041b4c099b453467c94" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 8.9 Tỷ</div>`)[0];
+                popup_ceda903f34fe6780e3b0178e8d88c0b6.setContent(html_0856ca7b916a0041b4c099b453467c94);
+            
+        
+
+        circle_marker_eb69a7b3877ab4f3f25f83eac592ca40.bindPopup(popup_ceda903f34fe6780e3b0178e8d88c0b6)
+        ;
+
+        
+    
+    
+            circle_marker_eb69a7b3877ab4f3f25f83eac592ca40.bindTooltip(
+                `<div>
+                     8.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d947f7313cd89f21c2b5631089be47b7 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_3f370cad99b0cddab5140d02afc815c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee5768ee901ed7adaab3af340be74627 = $(`<div id="html_ee5768ee901ed7adaab3af340be74627" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 9.8 Tỷ</div>`)[0];
+                popup_3f370cad99b0cddab5140d02afc815c8.setContent(html_ee5768ee901ed7adaab3af340be74627);
+            
+        
+
+        circle_marker_d947f7313cd89f21c2b5631089be47b7.bindPopup(popup_3f370cad99b0cddab5140d02afc815c8)
+        ;
+
+        
+    
+    
+            circle_marker_d947f7313cd89f21c2b5631089be47b7.bindTooltip(
+                `<div>
+                     9.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_487b51d0f3b793b5aa7dde9e0f1aa8cd = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_9d01407bb2aa9d53fb1680d22357eda9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c71596456610d0efb604b1531dd8c94b = $(`<div id="html_c71596456610d0efb604b1531dd8c94b" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 7.2 Tỷ</div>`)[0];
+                popup_9d01407bb2aa9d53fb1680d22357eda9.setContent(html_c71596456610d0efb604b1531dd8c94b);
+            
+        
+
+        circle_marker_487b51d0f3b793b5aa7dde9e0f1aa8cd.bindPopup(popup_9d01407bb2aa9d53fb1680d22357eda9)
+        ;
+
+        
+    
+    
+            circle_marker_487b51d0f3b793b5aa7dde9e0f1aa8cd.bindTooltip(
+                `<div>
+                     7.2 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_42f778f86571c350b59783ea86aabe27 = L.circleMarker(
+                [20.8708029, 105.862067],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_d4fb2d5268473781ea017dc07e1505d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e1e83996cb0c9f565072f8c220323a3 = $(`<div id="html_8e1e83996cb0c9f565072f8c220323a3" style="width: 100.0%; height: 100.0%;"><b>Dự án Him Lam Thường Tín, Huyện Thường Tín, Hà Nội</b><br>Giá: 9.9 Tỷ</div>`)[0];
+                popup_d4fb2d5268473781ea017dc07e1505d6.setContent(html_8e1e83996cb0c9f565072f8c220323a3);
+            
+        
+
+        circle_marker_42f778f86571c350b59783ea86aabe27.bindPopup(popup_d4fb2d5268473781ea017dc07e1505d6)
+        ;
+
+        
+    
+    
+            circle_marker_42f778f86571c350b59783ea86aabe27.bindTooltip(
+                `<div>
+                     9.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_745d20fa5018de66087de5622677168a = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_b6b8612606622a678af5dccdf56f7854 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3aedaba4b675dd18360ae3d2db0e8b8a = $(`<div id="html_3aedaba4b675dd18360ae3d2db0e8b8a" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 5.7 Tỷ</div>`)[0];
+                popup_b6b8612606622a678af5dccdf56f7854.setContent(html_3aedaba4b675dd18360ae3d2db0e8b8a);
+            
+        
+
+        circle_marker_745d20fa5018de66087de5622677168a.bindPopup(popup_b6b8612606622a678af5dccdf56f7854)
+        ;
+
+        
+    
+    
+            circle_marker_745d20fa5018de66087de5622677168a.bindTooltip(
+                `<div>
+                     5.7 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4323e3a552ab6c6170889c18be420433 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_3b190b7ea31a632e2318dbd29ca0cc29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b3472c13a85fa97ec3db07fe38cfb41 = $(`<div id="html_9b3472c13a85fa97ec3db07fe38cfb41" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.5 Tỷ</div>`)[0];
+                popup_3b190b7ea31a632e2318dbd29ca0cc29.setContent(html_9b3472c13a85fa97ec3db07fe38cfb41);
+            
+        
+
+        circle_marker_4323e3a552ab6c6170889c18be420433.bindPopup(popup_3b190b7ea31a632e2318dbd29ca0cc29)
+        ;
+
+        
+    
+    
+            circle_marker_4323e3a552ab6c6170889c18be420433.bindTooltip(
+                `<div>
+                     9.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a43147d261408c7b3e78f8f460297f0f = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_98c96253049d2cd6682bb52a887ed407 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94351f78437a5d658893910ae002f57c = $(`<div id="html_94351f78437a5d658893910ae002f57c" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 10.0 Tỷ</div>`)[0];
+                popup_98c96253049d2cd6682bb52a887ed407.setContent(html_94351f78437a5d658893910ae002f57c);
+            
+        
+
+        circle_marker_a43147d261408c7b3e78f8f460297f0f.bindPopup(popup_98c96253049d2cd6682bb52a887ed407)
+        ;
+
+        
+    
+    
+            circle_marker_a43147d261408c7b3e78f8f460297f0f.bindTooltip(
+                `<div>
+                     10.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc17481ddb18a6f6ae117dbd4785ca91 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_616ddbe70211001bad0b45b36b1f9fda = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a926abe99ac6f2e3d1830ae5f5f877e = $(`<div id="html_9a926abe99ac6f2e3d1830ae5f5f877e" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.8 Tỷ</div>`)[0];
+                popup_616ddbe70211001bad0b45b36b1f9fda.setContent(html_9a926abe99ac6f2e3d1830ae5f5f877e);
+            
+        
+
+        circle_marker_fc17481ddb18a6f6ae117dbd4785ca91.bindPopup(popup_616ddbe70211001bad0b45b36b1f9fda)
+        ;
+
+        
+    
+    
+            circle_marker_fc17481ddb18a6f6ae117dbd4785ca91.bindTooltip(
+                `<div>
+                     9.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b2d0fb07e4f2427731e094ab95fe5641 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_f7660e3da3be71ab4cce8a6e7f066dbe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bda691a38efed6119ee59d1604d2a4f5 = $(`<div id="html_bda691a38efed6119ee59d1604d2a4f5" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 8.9 Tỷ</div>`)[0];
+                popup_f7660e3da3be71ab4cce8a6e7f066dbe.setContent(html_bda691a38efed6119ee59d1604d2a4f5);
+            
+        
+
+        circle_marker_b2d0fb07e4f2427731e094ab95fe5641.bindPopup(popup_f7660e3da3be71ab4cce8a6e7f066dbe)
+        ;
+
+        
+    
+    
+            circle_marker_b2d0fb07e4f2427731e094ab95fe5641.bindTooltip(
+                `<div>
+                     8.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e9b7052c1785aa4acb8de7485cc52dfb = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_dfeb865941862e0b3a2d72ab55fc7218 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d267ca21ae98383959aba2ac1b9eb8a = $(`<div id="html_5d267ca21ae98383959aba2ac1b9eb8a" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.6 Tỷ</div>`)[0];
+                popup_dfeb865941862e0b3a2d72ab55fc7218.setContent(html_5d267ca21ae98383959aba2ac1b9eb8a);
+            
+        
+
+        circle_marker_e9b7052c1785aa4acb8de7485cc52dfb.bindPopup(popup_dfeb865941862e0b3a2d72ab55fc7218)
+        ;
+
+        
+    
+    
+            circle_marker_e9b7052c1785aa4acb8de7485cc52dfb.bindTooltip(
+                `<div>
+                     8.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a6f721e0f9ec810412778d9fdba390e8 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_3996cbf9092cb41df454dd82eb8c69d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d374c7253a0b2dd8f847eca80270506 = $(`<div id="html_4d374c7253a0b2dd8f847eca80270506" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 9.6 Tỷ</div>`)[0];
+                popup_3996cbf9092cb41df454dd82eb8c69d1.setContent(html_4d374c7253a0b2dd8f847eca80270506);
+            
+        
+
+        circle_marker_a6f721e0f9ec810412778d9fdba390e8.bindPopup(popup_3996cbf9092cb41df454dd82eb8c69d1)
+        ;
+
+        
+    
+    
+            circle_marker_a6f721e0f9ec810412778d9fdba390e8.bindTooltip(
+                `<div>
+                     9.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1cf896b24f260b515e5154299aba1532 = L.circleMarker(
+                [21.0540621, 107.3984934],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_dd061297c1ff860f2c8765d913f3b857 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2263204966e6b2bc12409ab2566850c = $(`<div id="html_b2263204966e6b2bc12409ab2566850c" style="width: 100.0%; height: 100.0%;"><b>Dự án Khu đô thị Phương Đông, Xã Đông Xá, Vân Đồn, Quảng Ninh</b><br>Giá: 9.4 Tỷ</div>`)[0];
+                popup_dd061297c1ff860f2c8765d913f3b857.setContent(html_b2263204966e6b2bc12409ab2566850c);
+            
+        
+
+        circle_marker_1cf896b24f260b515e5154299aba1532.bindPopup(popup_dd061297c1ff860f2c8765d913f3b857)
+        ;
+
+        
+    
+    
+            circle_marker_1cf896b24f260b515e5154299aba1532.bindTooltip(
+                `<div>
+                     9.4 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e3f674681fd16f717ff436250fafe425 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_a1c8dfe25331c3dc656f48b1fce072c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c0e25078362277a2d07975d51726c6c = $(`<div id="html_3c0e25078362277a2d07975d51726c6c" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 10.0 Tỷ</div>`)[0];
+                popup_a1c8dfe25331c3dc656f48b1fce072c8.setContent(html_3c0e25078362277a2d07975d51726c6c);
+            
+        
+
+        circle_marker_e3f674681fd16f717ff436250fafe425.bindPopup(popup_a1c8dfe25331c3dc656f48b1fce072c8)
+        ;
+
+        
+    
+    
+            circle_marker_e3f674681fd16f717ff436250fafe425.bindTooltip(
+                `<div>
+                     10.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a3919dfde9c51567f41de10dbcd67384 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_2fbddcd79faa463a990edcf919316049 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_476f59cb74cb15586132814a32e3bae1 = $(`<div id="html_476f59cb74cb15586132814a32e3bae1" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 7.8 Tỷ</div>`)[0];
+                popup_2fbddcd79faa463a990edcf919316049.setContent(html_476f59cb74cb15586132814a32e3bae1);
+            
+        
+
+        circle_marker_a3919dfde9c51567f41de10dbcd67384.bindPopup(popup_2fbddcd79faa463a990edcf919316049)
+        ;
+
+        
+    
+    
+            circle_marker_a3919dfde9c51567f41de10dbcd67384.bindTooltip(
+                `<div>
+                     7.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c14c8e61d376fa02b33729ffe271001 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_872f6d8d171518e43487c167815b58a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53c7ae4bc11ae404eb8e0dc5c1c97684 = $(`<div id="html_53c7ae4bc11ae404eb8e0dc5c1c97684" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.7 Tỷ</div>`)[0];
+                popup_872f6d8d171518e43487c167815b58a8.setContent(html_53c7ae4bc11ae404eb8e0dc5c1c97684);
+            
+        
+
+        circle_marker_3c14c8e61d376fa02b33729ffe271001.bindPopup(popup_872f6d8d171518e43487c167815b58a8)
+        ;
+
+        
+    
+    
+            circle_marker_3c14c8e61d376fa02b33729ffe271001.bindTooltip(
+                `<div>
+                     8.7 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b5fe1f3b48af0f13e80abaa9626406f7 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_e939c39b1bd581ef23688157a107848c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffebfa9cdb232b09f705caa75911bed9 = $(`<div id="html_ffebfa9cdb232b09f705caa75911bed9" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.45 Tỷ</div>`)[0];
+                popup_e939c39b1bd581ef23688157a107848c.setContent(html_ffebfa9cdb232b09f705caa75911bed9);
+            
+        
+
+        circle_marker_b5fe1f3b48af0f13e80abaa9626406f7.bindPopup(popup_e939c39b1bd581ef23688157a107848c)
+        ;
+
+        
+    
+    
+            circle_marker_b5fe1f3b48af0f13e80abaa9626406f7.bindTooltip(
+                `<div>
+                     9.45 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_25e72a0b0737b956840822ae525cead6 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_3b93d2eec9caa41f9b615bfecaca615c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9b7ce78b6fdb573563e0b8dc44a3636 = $(`<div id="html_b9b7ce78b6fdb573563e0b8dc44a3636" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 7.7 Tỷ</div>`)[0];
+                popup_3b93d2eec9caa41f9b615bfecaca615c.setContent(html_b9b7ce78b6fdb573563e0b8dc44a3636);
+            
+        
+
+        circle_marker_25e72a0b0737b956840822ae525cead6.bindPopup(popup_3b93d2eec9caa41f9b615bfecaca615c)
+        ;
+
+        
+    
+    
+            circle_marker_25e72a0b0737b956840822ae525cead6.bindTooltip(
+                `<div>
+                     7.7 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_51eb49614f9e22b3a2a0781a88a3477b = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_92b5f6107b597ce53a7c033311299ec6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70346a6776695f518ef42c154934c8c5 = $(`<div id="html_70346a6776695f518ef42c154934c8c5" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.59 Tỷ</div>`)[0];
+                popup_92b5f6107b597ce53a7c033311299ec6.setContent(html_70346a6776695f518ef42c154934c8c5);
+            
+        
+
+        circle_marker_51eb49614f9e22b3a2a0781a88a3477b.bindPopup(popup_92b5f6107b597ce53a7c033311299ec6)
+        ;
+
+        
+    
+    
+            circle_marker_51eb49614f9e22b3a2a0781a88a3477b.bindTooltip(
+                `<div>
+                     9.59 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_52e96fe481cc35940271179b5bec8ae3 = L.circleMarker(
+                [21.0847163, 105.8166344],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_95aa66a65f303f422bc6ca567f20155f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_588411c7d6fc947fe4d21f938ef3cf29 = $(`<div id="html_588411c7d6fc947fe4d21f938ef3cf29" style="width: 100.0%; height: 100.0%;"><b>Đường An Dương Vương, Phường Phú Thượng, Tây Hồ, Hà Nội</b><br>Giá: 10.0 Tỷ</div>`)[0];
+                popup_95aa66a65f303f422bc6ca567f20155f.setContent(html_588411c7d6fc947fe4d21f938ef3cf29);
+            
+        
+
+        circle_marker_52e96fe481cc35940271179b5bec8ae3.bindPopup(popup_95aa66a65f303f422bc6ca567f20155f)
+        ;
+
+        
+    
+    
+            circle_marker_52e96fe481cc35940271179b5bec8ae3.bindTooltip(
+                `<div>
+                     10.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_de7c06ac258b535ce6c157d30ef9d4e6 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_f7700cb7ec827a7153e03630fab70cb2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb758f306dba7c8e01a62b2a1ce98b11 = $(`<div id="html_eb758f306dba7c8e01a62b2a1ce98b11" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.63 Tỷ</div>`)[0];
+                popup_f7700cb7ec827a7153e03630fab70cb2.setContent(html_eb758f306dba7c8e01a62b2a1ce98b11);
+            
+        
+
+        circle_marker_de7c06ac258b535ce6c157d30ef9d4e6.bindPopup(popup_f7700cb7ec827a7153e03630fab70cb2)
+        ;
+
+        
+    
+    
+            circle_marker_de7c06ac258b535ce6c157d30ef9d4e6.bindTooltip(
+                `<div>
+                     8.63 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b11795472482acf1be3a74e90a9de012 = L.circleMarker(
+                [21.0361576, 105.8015505],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_60bce84b2d22cf772791fc8c55c7f7be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ff2af2a45232ace853ccd1dc8c52397 = $(`<div id="html_8ff2af2a45232ace853ccd1dc8c52397" style="width: 100.0%; height: 100.0%;"><b>Ngõ 132, Đường Cầu Giấy, Phường Quan Hoa, Cầu Giấy, Hà Nội</b><br>Giá: 7.5 Tỷ</div>`)[0];
+                popup_60bce84b2d22cf772791fc8c55c7f7be.setContent(html_8ff2af2a45232ace853ccd1dc8c52397);
+            
+        
+
+        circle_marker_b11795472482acf1be3a74e90a9de012.bindPopup(popup_60bce84b2d22cf772791fc8c55c7f7be)
+        ;
+
+        
+    
+    
+            circle_marker_b11795472482acf1be3a74e90a9de012.bindTooltip(
+                `<div>
+                     7.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dfc2e4c09e958e0124df4438efb15962 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_1ffd6c187a63d9445f07c17b2d7d533b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_464e0a140c6b0c47ea8564222121dc0a = $(`<div id="html_464e0a140c6b0c47ea8564222121dc0a" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.5 Tỷ</div>`)[0];
+                popup_1ffd6c187a63d9445f07c17b2d7d533b.setContent(html_464e0a140c6b0c47ea8564222121dc0a);
+            
+        
+
+        circle_marker_dfc2e4c09e958e0124df4438efb15962.bindPopup(popup_1ffd6c187a63d9445f07c17b2d7d533b)
+        ;
+
+        
+    
+    
+            circle_marker_dfc2e4c09e958e0124df4438efb15962.bindTooltip(
+                `<div>
+                     8.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_848c3f2e786036f9fb3a5d928614fca6 = L.circleMarker(
+                [20.9509887, 105.9449177],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_3d40615c6e2fa870d7f3f3f761062d8b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2cb8c145a073d75f0fffd2c3ec78ee7e = $(`<div id="html_2cb8c145a073d75f0fffd2c3ec78ee7e" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Huyện Văn Giang, Hưng Yên</b><br>Giá: 8.1 Tỷ</div>`)[0];
+                popup_3d40615c6e2fa870d7f3f3f761062d8b.setContent(html_2cb8c145a073d75f0fffd2c3ec78ee7e);
+            
+        
+
+        circle_marker_848c3f2e786036f9fb3a5d928614fca6.bindPopup(popup_3d40615c6e2fa870d7f3f3f761062d8b)
+        ;
+
+        
+    
+    
+            circle_marker_848c3f2e786036f9fb3a5d928614fca6.bindTooltip(
+                `<div>
+                     8.1 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_52cab053eac76f463b50bf26658c6038 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_26afaf5439c6a6b2835f0e20a79e89df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2481fa6aee6935f4f3886936a4ac9bfa = $(`<div id="html_2481fa6aee6935f4f3886936a4ac9bfa" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.0 Tỷ</div>`)[0];
+                popup_26afaf5439c6a6b2835f0e20a79e89df.setContent(html_2481fa6aee6935f4f3886936a4ac9bfa);
+            
+        
+
+        circle_marker_52cab053eac76f463b50bf26658c6038.bindPopup(popup_26afaf5439c6a6b2835f0e20a79e89df)
+        ;
+
+        
+    
+    
+            circle_marker_52cab053eac76f463b50bf26658c6038.bindTooltip(
+                `<div>
+                     9.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03422285c549296e69afffaf8c65cd6a = L.circleMarker(
+                [21.0685408, 105.5455333],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_a2dc66916569fde80750ed8553e560a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad7473f9c7dec5c95f4d5fc6629307d9 = $(`<div id="html_ad7473f9c7dec5c95f4d5fc6629307d9" style="width: 100.0%; height: 100.0%;"><b>Xã Lại Thượng, Thạch Thất, Hà Nội</b><br>Giá: 7.8 Tỷ</div>`)[0];
+                popup_a2dc66916569fde80750ed8553e560a5.setContent(html_ad7473f9c7dec5c95f4d5fc6629307d9);
+            
+        
+
+        circle_marker_03422285c549296e69afffaf8c65cd6a.bindPopup(popup_a2dc66916569fde80750ed8553e560a5)
+        ;
+
+        
+    
+    
+            circle_marker_03422285c549296e69afffaf8c65cd6a.bindTooltip(
+                `<div>
+                     7.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e1ad2ec47f7f0b689ca0235f8c825b07 = L.circleMarker(
+                [22.2065082, 104.963453],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_7ed98c0c280e247f1562174bcd4afb31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5deb56b231368c3de10fca2411e38b7b = $(`<div id="html_5deb56b231368c3de10fca2411e38b7b" style="width: 100.0%; height: 100.0%;"><b>Dự án Sông Hồng Diamond City, Đường 379, Xã Yên Phú, Yên Mỹ, Hưng Yên</b><br>Giá: 6.5 Tỷ</div>`)[0];
+                popup_7ed98c0c280e247f1562174bcd4afb31.setContent(html_5deb56b231368c3de10fca2411e38b7b);
+            
+        
+
+        circle_marker_e1ad2ec47f7f0b689ca0235f8c825b07.bindPopup(popup_7ed98c0c280e247f1562174bcd4afb31)
+        ;
+
+        
+    
+    
+            circle_marker_e1ad2ec47f7f0b689ca0235f8c825b07.bindTooltip(
+                `<div>
+                     6.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5510162e37714d9bac1ada18feb99720 = L.circleMarker(
+                [21.0256875, 105.758816],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_9e8c44f3f3eec756d392edd7d4e5f738 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_477004ead1d547a94ab5ad9b998ef898 = $(`<div id="html_477004ead1d547a94ab5ad9b998ef898" style="width: 100.0%; height: 100.0%;"><b>Đường Phú Mỹ, Phường Mỹ Đình 1, Nam Từ Liêm, Hà Nội.</b><br>Giá: 8.8 Tỷ</div>`)[0];
+                popup_9e8c44f3f3eec756d392edd7d4e5f738.setContent(html_477004ead1d547a94ab5ad9b998ef898);
+            
+        
+
+        circle_marker_5510162e37714d9bac1ada18feb99720.bindPopup(popup_9e8c44f3f3eec756d392edd7d4e5f738)
+        ;
+
+        
+    
+    
+            circle_marker_5510162e37714d9bac1ada18feb99720.bindTooltip(
+                `<div>
+                     8.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bf3c4ce3e91be50a3c91f0b231fe7763 = L.circleMarker(
+                [20.9263129, 105.7609795],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_2ff82186cc8f62c0faedcc8121187c22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d95d0cdfd252174de88610ae9ce63f0f = $(`<div id="html_d95d0cdfd252174de88610ae9ce63f0f" style="width: 100.0%; height: 100.0%;"><b>Đường La Phù, Xã La Phù, Hoài Đức, Hà Nội</b><br>Giá: 3.85 Tỷ</div>`)[0];
+                popup_2ff82186cc8f62c0faedcc8121187c22.setContent(html_d95d0cdfd252174de88610ae9ce63f0f);
+            
+        
+
+        circle_marker_bf3c4ce3e91be50a3c91f0b231fe7763.bindPopup(popup_2ff82186cc8f62c0faedcc8121187c22)
+        ;
+
+        
+    
+    
+            circle_marker_bf3c4ce3e91be50a3c91f0b231fe7763.bindTooltip(
+                `<div>
+                     3.85 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6d714f7607c86641d06eb11ad0e88fdc = L.circleMarker(
+                [21.0253406, 105.7974264],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_dc0a61bd9fc72577a618d6529655404e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d922f17d649d1e9ebc333ef4be32ff8 = $(`<div id="html_9d922f17d649d1e9ebc333ef4be32ff8" style="width: 100.0%; height: 100.0%;"><b>Đường Nguyễn Khang, Phường Yên Hòa, Cầu Giấy, Hà Nội</b><br>Giá: 10.0 Tỷ</div>`)[0];
+                popup_dc0a61bd9fc72577a618d6529655404e.setContent(html_9d922f17d649d1e9ebc333ef4be32ff8);
+            
+        
+
+        circle_marker_6d714f7607c86641d06eb11ad0e88fdc.bindPopup(popup_dc0a61bd9fc72577a618d6529655404e)
+        ;
+
+        
+    
+    
+            circle_marker_6d714f7607c86641d06eb11ad0e88fdc.bindTooltip(
+                `<div>
+                     10.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3edf52c46e64ad0d046a1ad9527c3658 = L.circleMarker(
+                [20.9624811, 105.743952],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_80c11ab78b573dec00e8858cf841c96b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_30b2d7579b701b64503a8b8672547542 = $(`<div id="html_30b2d7579b701b64503a8b8672547542" style="width: 100.0%; height: 100.0%;"><b>Yên Nghĩa, Hà Đông, Hà Nội</b><br>Giá: 2.9 Tỷ</div>`)[0];
+                popup_80c11ab78b573dec00e8858cf841c96b.setContent(html_30b2d7579b701b64503a8b8672547542);
+            
+        
+
+        circle_marker_3edf52c46e64ad0d046a1ad9527c3658.bindPopup(popup_80c11ab78b573dec00e8858cf841c96b)
+        ;
+
+        
+    
+    
+            circle_marker_3edf52c46e64ad0d046a1ad9527c3658.bindTooltip(
+                `<div>
+                     2.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c914c402faafbf0ae849927c16f44a56 = L.circleMarker(
+                [20.936692, 105.7094257],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_1471ba87f7d27f7db64b90c038b79a7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9e99c536921613ad8d57dd743dea96a = $(`<div id="html_e9e99c536921613ad8d57dd743dea96a" style="width: 100.0%; height: 100.0%;"><b>Phụng Châu, Chương Mỹ, Hà Nội</b><br>Giá: 2.1 Tỷ</div>`)[0];
+                popup_1471ba87f7d27f7db64b90c038b79a7a.setContent(html_e9e99c536921613ad8d57dd743dea96a);
+            
+        
+
+        circle_marker_c914c402faafbf0ae849927c16f44a56.bindPopup(popup_1471ba87f7d27f7db64b90c038b79a7a)
+        ;
+
+        
+    
+    
+            circle_marker_c914c402faafbf0ae849927c16f44a56.bindTooltip(
+                `<div>
+                     2.1 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b10eac6b43f41141436d9c8b9770fcb3 = L.circleMarker(
+                [22.2065082, 104.963453],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_48c0d4aea4e41b4e7a9723bdb06948e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e93cde8ba08c856cca054a2d358b5c1a = $(`<div id="html_e93cde8ba08c856cca054a2d358b5c1a" style="width: 100.0%; height: 100.0%;"><b>Dự án Sông Hồng Diamond City, Đường 379, Xã Yên Phú, Yên Mỹ, Hưng Yên</b><br>Giá: 6.6 Tỷ</div>`)[0];
+                popup_48c0d4aea4e41b4e7a9723bdb06948e9.setContent(html_e93cde8ba08c856cca054a2d358b5c1a);
+            
+        
+
+        circle_marker_b10eac6b43f41141436d9c8b9770fcb3.bindPopup(popup_48c0d4aea4e41b4e7a9723bdb06948e9)
+        ;
+
+        
+    
+    
+            circle_marker_b10eac6b43f41141436d9c8b9770fcb3.bindTooltip(
+                `<div>
+                     6.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_94b2ffe807e77c17c5a1931b3904ddde = L.circleMarker(
+                [22.2065082, 104.963453],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_72b0e583b9da8962e8025d225fbffb35 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_761e4b4e3fdac78c4dfa4bef8ab87c31 = $(`<div id="html_761e4b4e3fdac78c4dfa4bef8ab87c31" style="width: 100.0%; height: 100.0%;"><b>Dự án Sông Hồng Diamond City, Đường 379, Xã Yên Phú, Yên Mỹ, Hưng Yên</b><br>Giá: 6.7 Tỷ</div>`)[0];
+                popup_72b0e583b9da8962e8025d225fbffb35.setContent(html_761e4b4e3fdac78c4dfa4bef8ab87c31);
+            
+        
+
+        circle_marker_94b2ffe807e77c17c5a1931b3904ddde.bindPopup(popup_72b0e583b9da8962e8025d225fbffb35)
+        ;
+
+        
+    
+    
+            circle_marker_94b2ffe807e77c17c5a1931b3904ddde.bindTooltip(
+                `<div>
+                     6.7 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_53bf1ad43d87661c0f3e5243329f43f4 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_9518f11496579f5cc84188dafd6cd170 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b5f611cb5d2eafb27a2ae6623b31c83 = $(`<div id="html_0b5f611cb5d2eafb27a2ae6623b31c83" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 8.15 Tỷ</div>`)[0];
+                popup_9518f11496579f5cc84188dafd6cd170.setContent(html_0b5f611cb5d2eafb27a2ae6623b31c83);
+            
+        
+
+        circle_marker_53bf1ad43d87661c0f3e5243329f43f4.bindPopup(popup_9518f11496579f5cc84188dafd6cd170)
+        ;
+
+        
+    
+    
+            circle_marker_53bf1ad43d87661c0f3e5243329f43f4.bindTooltip(
+                `<div>
+                     8.15 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_73c4ebfd8bc73853a64eba38d4044bd0 = L.circleMarker(
+                [21.069249, 105.7859403],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_3d1465c6b5837e2334d0b79a5e8d9bcf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc05f6ba94926272470c69a2bd9bc888 = $(`<div id="html_bc05f6ba94926272470c69a2bd9bc888" style="width: 100.0%; height: 100.0%;"><b>Ngõ 401, Đường Xuân Đỉnh, Phường Xuân Đỉnh, Bắc Từ Liêm, Hà Nội</b><br>Giá: 7.6 Tỷ</div>`)[0];
+                popup_3d1465c6b5837e2334d0b79a5e8d9bcf.setContent(html_bc05f6ba94926272470c69a2bd9bc888);
+            
+        
+
+        circle_marker_73c4ebfd8bc73853a64eba38d4044bd0.bindPopup(popup_3d1465c6b5837e2334d0b79a5e8d9bcf)
+        ;
+
+        
+    
+    
+            circle_marker_73c4ebfd8bc73853a64eba38d4044bd0.bindTooltip(
+                `<div>
+                     7.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c657a534b9578cf8023aeb478867bdd9 = L.circleMarker(
+                [21.0341237, 105.8058112],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_2cd58c09e54102bd907ca0749313b607 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2488b186896cc671af14741db0211bf5 = $(`<div id="html_2488b186896cc671af14741db0211bf5" style="width: 100.0%; height: 100.0%;"><b>Đường Đào Tấn, Phường Cống Vị, Ba Đình, Hà Nội</b><br>Giá: 9.5 Tỷ</div>`)[0];
+                popup_2cd58c09e54102bd907ca0749313b607.setContent(html_2488b186896cc671af14741db0211bf5);
+            
+        
+
+        circle_marker_c657a534b9578cf8023aeb478867bdd9.bindPopup(popup_2cd58c09e54102bd907ca0749313b607)
+        ;
+
+        
+    
+    
+            circle_marker_c657a534b9578cf8023aeb478867bdd9.bindTooltip(
+                `<div>
+                     9.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aa919a774feec950a277895d6d547649 = L.circleMarker(
+                [21.0110935, 105.8213374],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_d8d4334dac5beb0c8be45f58a8729c2e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26e084c3b381f6c85210e7ebb7dd9a2f = $(`<div id="html_26e084c3b381f6c85210e7ebb7dd9a2f" style="width: 100.0%; height: 100.0%;"><b>Phố Thái Hà, Phường Trung Liệt, Đống Đa, Hà Nội</b><br>Giá: 7.65 Tỷ</div>`)[0];
+                popup_d8d4334dac5beb0c8be45f58a8729c2e.setContent(html_26e084c3b381f6c85210e7ebb7dd9a2f);
+            
+        
+
+        circle_marker_aa919a774feec950a277895d6d547649.bindPopup(popup_d8d4334dac5beb0c8be45f58a8729c2e)
+        ;
+
+        
+    
+    
+            circle_marker_aa919a774feec950a277895d6d547649.bindTooltip(
+                `<div>
+                     7.65 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_81f73fde154c2b6b7951c66b336d2a02 = L.circleMarker(
+                [21.1882864, 105.711971],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_bd3bf650906442c3531d70872a2563e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5713769b04cb6e76400d8d41718460b = $(`<div id="html_a5713769b04cb6e76400d8d41718460b" style="width: 100.0%; height: 100.0%;"><b>Dự án HUD Me Linh Central, Xã Thanh Lâm, Mê Linh, Hà Nội</b><br>Giá: 8.4 Tỷ</div>`)[0];
+                popup_bd3bf650906442c3531d70872a2563e5.setContent(html_a5713769b04cb6e76400d8d41718460b);
+            
+        
+
+        circle_marker_81f73fde154c2b6b7951c66b336d2a02.bindPopup(popup_bd3bf650906442c3531d70872a2563e5)
+        ;
+
+        
+    
+    
+            circle_marker_81f73fde154c2b6b7951c66b336d2a02.bindTooltip(
+                `<div>
+                     8.4 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2f02de9e7fbab3f9f3d258bce1262ef7 = L.circleMarker(
+                [21.0044709, 105.8048018],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_5863f1fc5e500e0777c3ae154d315233 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_909acfff221222d432d3831e63e33bed = $(`<div id="html_909acfff221222d432d3831e63e33bed" style="width: 100.0%; height: 100.0%;"><b>Đường Nguyễn Trãi, Phường Nhân Chính, Thanh Xuân, Hà Nội</b><br>Giá: 8.9 Tỷ</div>`)[0];
+                popup_5863f1fc5e500e0777c3ae154d315233.setContent(html_909acfff221222d432d3831e63e33bed);
+            
+        
+
+        circle_marker_2f02de9e7fbab3f9f3d258bce1262ef7.bindPopup(popup_5863f1fc5e500e0777c3ae154d315233)
+        ;
+
+        
+    
+    
+            circle_marker_2f02de9e7fbab3f9f3d258bce1262ef7.bindTooltip(
+                `<div>
+                     8.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_709f1fdced8ceafbd0e025c021a022bd = L.circleMarker(
+                [21.0023029, 105.7633439],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_e723f1693e8fce0fc5bee59273dbd4ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f26f6f4b21ed7ef0f98461ff93dfb87e = $(`<div id="html_f26f6f4b21ed7ef0f98461ff93dfb87e" style="width: 100.0%; height: 100.0%;"><b>Đường Quang Tiến, Phường Đại Mỗ, Nam Từ Liêm, Hà Nội.</b><br>Giá: 5.6 Tỷ</div>`)[0];
+                popup_e723f1693e8fce0fc5bee59273dbd4ea.setContent(html_f26f6f4b21ed7ef0f98461ff93dfb87e);
+            
+        
+
+        circle_marker_709f1fdced8ceafbd0e025c021a022bd.bindPopup(popup_e723f1693e8fce0fc5bee59273dbd4ea)
+        ;
+
+        
+    
+    
+            circle_marker_709f1fdced8ceafbd0e025c021a022bd.bindTooltip(
+                `<div>
+                     5.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_29a83da5c49b589270402e795be23ecc = L.circleMarker(
+                [22.2065082, 104.963453],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_1dd60fb6f121074ceb1f3bcd08bab256 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a039d94bb926c430bb10a053bf93c2f = $(`<div id="html_5a039d94bb926c430bb10a053bf93c2f" style="width: 100.0%; height: 100.0%;"><b>Dự án Sông Hồng Diamond City, Đường 379, Xã Yên Phú, Yên Mỹ, Hưng Yên</b><br>Giá: 6.6 Tỷ</div>`)[0];
+                popup_1dd60fb6f121074ceb1f3bcd08bab256.setContent(html_5a039d94bb926c430bb10a053bf93c2f);
+            
+        
+
+        circle_marker_29a83da5c49b589270402e795be23ecc.bindPopup(popup_1dd60fb6f121074ceb1f3bcd08bab256)
+        ;
+
+        
+    
+    
+            circle_marker_29a83da5c49b589270402e795be23ecc.bindTooltip(
+                `<div>
+                     6.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f5a1b3bd67b00bd2276d52c93a830e73 = L.circleMarker(
+                [20.9782225, 105.7911781],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_79ab581a354d4fe007a943bbf9e958cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0634c59564f9e6433c7876ebeb9c21eb = $(`<div id="html_0634c59564f9e6433c7876ebeb9c21eb" style="width: 100.0%; height: 100.0%;"><b>Đường Mỗ Lao, Phường Văn Quán, Hà Đông, Hà Nội</b><br>Giá: 4.95 Tỷ</div>`)[0];
+                popup_79ab581a354d4fe007a943bbf9e958cc.setContent(html_0634c59564f9e6433c7876ebeb9c21eb);
+            
+        
+
+        circle_marker_f5a1b3bd67b00bd2276d52c93a830e73.bindPopup(popup_79ab581a354d4fe007a943bbf9e958cc)
+        ;
+
+        
+    
+    
+            circle_marker_f5a1b3bd67b00bd2276d52c93a830e73.bindTooltip(
+                `<div>
+                     4.95 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bccfe99213c5999d042d61f9d48f7e79 = L.circleMarker(
+                [20.962785, 105.7688377],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_24ad8c1f26f6ca952cae44a886ab0372 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f10b759976c80ea308aded19a058bfc = $(`<div id="html_2f10b759976c80ea308aded19a058bfc" style="width: 100.0%; height: 100.0%;"><b>Dự án Thanh Hà Mường Thanh, Phường Kiến Hưng, Hà Đông, Hà Nội</b><br>Giá: 7.5 Tỷ</div>`)[0];
+                popup_24ad8c1f26f6ca952cae44a886ab0372.setContent(html_2f10b759976c80ea308aded19a058bfc);
+            
+        
+
+        circle_marker_bccfe99213c5999d042d61f9d48f7e79.bindPopup(popup_24ad8c1f26f6ca952cae44a886ab0372)
+        ;
+
+        
+    
+    
+            circle_marker_bccfe99213c5999d042d61f9d48f7e79.bindTooltip(
+                `<div>
+                     7.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_60fed32f77388eb367e90d9aeada2816 = L.circleMarker(
+                [20.9624811, 105.743952],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_edecd38299fe542107a40f85e3a74860 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82c7ea92f2c1922864079ea0a03fa172 = $(`<div id="html_82c7ea92f2c1922864079ea0a03fa172" style="width: 100.0%; height: 100.0%;"><b>Đường Tố Hữu, Phường Yên Nghĩa, Hà Đông, Hà Nội</b><br>Giá: 2.9 Tỷ</div>`)[0];
+                popup_edecd38299fe542107a40f85e3a74860.setContent(html_82c7ea92f2c1922864079ea0a03fa172);
+            
+        
+
+        circle_marker_60fed32f77388eb367e90d9aeada2816.bindPopup(popup_edecd38299fe542107a40f85e3a74860)
+        ;
+
+        
+    
+    
+            circle_marker_60fed32f77388eb367e90d9aeada2816.bindTooltip(
+                `<div>
+                     2.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9588b3bea3962db5a8305287258f4d3b = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_6fb0d4dd08e8c110ab94da3847a0b183 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a83ea785b9813149e53f2259e013217 = $(`<div id="html_1a83ea785b9813149e53f2259e013217" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 7.5 Tỷ</div>`)[0];
+                popup_6fb0d4dd08e8c110ab94da3847a0b183.setContent(html_1a83ea785b9813149e53f2259e013217);
+            
+        
+
+        circle_marker_9588b3bea3962db5a8305287258f4d3b.bindPopup(popup_6fb0d4dd08e8c110ab94da3847a0b183)
+        ;
+
+        
+    
+    
+            circle_marker_9588b3bea3962db5a8305287258f4d3b.bindTooltip(
+                `<div>
+                     7.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50da7388b483b465a97f578c17cc1fe8 = L.circleMarker(
+                [21.0165632, 105.7948257],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_5f7d47bb6d7a4f4394f5acf28ec7a348 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea011624726705febf1405ec7ef45c8f = $(`<div id="html_ea011624726705febf1405ec7ef45c8f" style="width: 100.0%; height: 100.0%;"><b>Phố Trung Kính, Phường Trung Hòa, Cầu Giấy, Hà Nội</b><br>Giá: 6.85 Tỷ</div>`)[0];
+                popup_5f7d47bb6d7a4f4394f5acf28ec7a348.setContent(html_ea011624726705febf1405ec7ef45c8f);
+            
+        
+
+        circle_marker_50da7388b483b465a97f578c17cc1fe8.bindPopup(popup_5f7d47bb6d7a4f4394f5acf28ec7a348)
+        ;
+
+        
+    
+    
+            circle_marker_50da7388b483b465a97f578c17cc1fe8.bindTooltip(
+                `<div>
+                     6.85 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            tile_layer_670a999ed089384d7cfbe21ccc164d63.addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+            var circle_marker_4b3e53ffbc6f892d64e209a5afdb6ccd = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_ed1df9c5d1a5aab23e091139230ae117 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f9c2711b93323d1be87f00acfc14b13 = $(`<div id="html_8f9c2711b93323d1be87f00acfc14b13" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.6 Tỷ</div>`)[0];
+                popup_ed1df9c5d1a5aab23e091139230ae117.setContent(html_8f9c2711b93323d1be87f00acfc14b13);
+            
+        
+
+        circle_marker_4b3e53ffbc6f892d64e209a5afdb6ccd.bindPopup(popup_ed1df9c5d1a5aab23e091139230ae117)
+        ;
+
+        
+    
+    
+            circle_marker_4b3e53ffbc6f892d64e209a5afdb6ccd.bindTooltip(
+                `<div>
+                     8.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5407302ec8c1198abcd9ba080444abd4 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_fda7ec7b55a07a7f15f65f8e7bd1f310 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e70b7b65037849adbf329984842fe3b = $(`<div id="html_2e70b7b65037849adbf329984842fe3b" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 7.5 Tỷ</div>`)[0];
+                popup_fda7ec7b55a07a7f15f65f8e7bd1f310.setContent(html_2e70b7b65037849adbf329984842fe3b);
+            
+        
+
+        circle_marker_5407302ec8c1198abcd9ba080444abd4.bindPopup(popup_fda7ec7b55a07a7f15f65f8e7bd1f310)
+        ;
+
+        
+    
+    
+            circle_marker_5407302ec8c1198abcd9ba080444abd4.bindTooltip(
+                `<div>
+                     7.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d6df6c7f0609432174e6a989f2dab540 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_8544b56623b78c2edddab8ea9a801d4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b6302fd3daf0d420ba6bd329c48c263 = $(`<div id="html_5b6302fd3daf0d420ba6bd329c48c263" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 8.9 Tỷ</div>`)[0];
+                popup_8544b56623b78c2edddab8ea9a801d4c.setContent(html_5b6302fd3daf0d420ba6bd329c48c263);
+            
+        
+
+        circle_marker_d6df6c7f0609432174e6a989f2dab540.bindPopup(popup_8544b56623b78c2edddab8ea9a801d4c)
+        ;
+
+        
+    
+    
+            circle_marker_d6df6c7f0609432174e6a989f2dab540.bindTooltip(
+                `<div>
+                     8.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9fefc2696092291fae2252b15f04cfd2 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_98ebdb894724cff5ffa407430b418b62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f4893ddede0830df08c76e3015506f4d = $(`<div id="html_f4893ddede0830df08c76e3015506f4d" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 9.8 Tỷ</div>`)[0];
+                popup_98ebdb894724cff5ffa407430b418b62.setContent(html_f4893ddede0830df08c76e3015506f4d);
+            
+        
+
+        circle_marker_9fefc2696092291fae2252b15f04cfd2.bindPopup(popup_98ebdb894724cff5ffa407430b418b62)
+        ;
+
+        
+    
+    
+            circle_marker_9fefc2696092291fae2252b15f04cfd2.bindTooltip(
+                `<div>
+                     9.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dfad55fde6aa3a7c2bc0223428eaf0a4 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_4555ebb5a09f8f21a283090567e88f8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c0b85bab226d93be584f10a29daadfc = $(`<div id="html_9c0b85bab226d93be584f10a29daadfc" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 7.2 Tỷ</div>`)[0];
+                popup_4555ebb5a09f8f21a283090567e88f8e.setContent(html_9c0b85bab226d93be584f10a29daadfc);
+            
+        
+
+        circle_marker_dfad55fde6aa3a7c2bc0223428eaf0a4.bindPopup(popup_4555ebb5a09f8f21a283090567e88f8e)
+        ;
+
+        
+    
+    
+            circle_marker_dfad55fde6aa3a7c2bc0223428eaf0a4.bindTooltip(
+                `<div>
+                     7.2 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_140f6cfb71b2c34ddcd39fb930540acb = L.circleMarker(
+                [20.8708029, 105.862067],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_24df9857415d991badd0a26258a61cb7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1114349a79ed186fd3b299089ae819da = $(`<div id="html_1114349a79ed186fd3b299089ae819da" style="width: 100.0%; height: 100.0%;"><b>Dự án Him Lam Thường Tín, Huyện Thường Tín, Hà Nội</b><br>Giá: 9.9 Tỷ</div>`)[0];
+                popup_24df9857415d991badd0a26258a61cb7.setContent(html_1114349a79ed186fd3b299089ae819da);
+            
+        
+
+        circle_marker_140f6cfb71b2c34ddcd39fb930540acb.bindPopup(popup_24df9857415d991badd0a26258a61cb7)
+        ;
+
+        
+    
+    
+            circle_marker_140f6cfb71b2c34ddcd39fb930540acb.bindTooltip(
+                `<div>
+                     9.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9974cd58702884dbbd77a696e37927d9 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_ba60031f67779da7fa99efac8b1f7756 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23d4c360907acecd30345ce26eb2a21a = $(`<div id="html_23d4c360907acecd30345ce26eb2a21a" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 5.7 Tỷ</div>`)[0];
+                popup_ba60031f67779da7fa99efac8b1f7756.setContent(html_23d4c360907acecd30345ce26eb2a21a);
+            
+        
+
+        circle_marker_9974cd58702884dbbd77a696e37927d9.bindPopup(popup_ba60031f67779da7fa99efac8b1f7756)
+        ;
+
+        
+    
+    
+            circle_marker_9974cd58702884dbbd77a696e37927d9.bindTooltip(
+                `<div>
+                     5.7 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c368a8591be908301eb448ebfed8eadc = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_6890fe482c6b7792a3f304e10651112b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9b79d32487364a7475f4ea5fed95544 = $(`<div id="html_e9b79d32487364a7475f4ea5fed95544" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.5 Tỷ</div>`)[0];
+                popup_6890fe482c6b7792a3f304e10651112b.setContent(html_e9b79d32487364a7475f4ea5fed95544);
+            
+        
+
+        circle_marker_c368a8591be908301eb448ebfed8eadc.bindPopup(popup_6890fe482c6b7792a3f304e10651112b)
+        ;
+
+        
+    
+    
+            circle_marker_c368a8591be908301eb448ebfed8eadc.bindTooltip(
+                `<div>
+                     9.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_de6b655d009be7a8802229496bea45cc = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_5a0761593c099fb73d91a40866cc066d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9cbc5c046d2e5884f8a7876efbcfede = $(`<div id="html_d9cbc5c046d2e5884f8a7876efbcfede" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 10.0 Tỷ</div>`)[0];
+                popup_5a0761593c099fb73d91a40866cc066d.setContent(html_d9cbc5c046d2e5884f8a7876efbcfede);
+            
+        
+
+        circle_marker_de6b655d009be7a8802229496bea45cc.bindPopup(popup_5a0761593c099fb73d91a40866cc066d)
+        ;
+
+        
+    
+    
+            circle_marker_de6b655d009be7a8802229496bea45cc.bindTooltip(
+                `<div>
+                     10.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9619bdcb2189eaee7c27eae2bdeb61a2 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_9776b41117239f3fb6fa383ee91caf31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4113c245b08a3fda90d68b6cc31744b3 = $(`<div id="html_4113c245b08a3fda90d68b6cc31744b3" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.8 Tỷ</div>`)[0];
+                popup_9776b41117239f3fb6fa383ee91caf31.setContent(html_4113c245b08a3fda90d68b6cc31744b3);
+            
+        
+
+        circle_marker_9619bdcb2189eaee7c27eae2bdeb61a2.bindPopup(popup_9776b41117239f3fb6fa383ee91caf31)
+        ;
+
+        
+    
+    
+            circle_marker_9619bdcb2189eaee7c27eae2bdeb61a2.bindTooltip(
+                `<div>
+                     9.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8582a55a47b8757e5d8b9c0742d67295 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_91973f6a00d67008551a50d136842893 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5184140df5d76337cc8678eb144b3e76 = $(`<div id="html_5184140df5d76337cc8678eb144b3e76" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 8.9 Tỷ</div>`)[0];
+                popup_91973f6a00d67008551a50d136842893.setContent(html_5184140df5d76337cc8678eb144b3e76);
+            
+        
+
+        circle_marker_8582a55a47b8757e5d8b9c0742d67295.bindPopup(popup_91973f6a00d67008551a50d136842893)
+        ;
+
+        
+    
+    
+            circle_marker_8582a55a47b8757e5d8b9c0742d67295.bindTooltip(
+                `<div>
+                     8.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a140b2e697d51994400f30dae0fb785a = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_080480732a09000976bf8faeae745666 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eee0c1292e9ccdbe7e764f79f8dd33c4 = $(`<div id="html_eee0c1292e9ccdbe7e764f79f8dd33c4" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.6 Tỷ</div>`)[0];
+                popup_080480732a09000976bf8faeae745666.setContent(html_eee0c1292e9ccdbe7e764f79f8dd33c4);
+            
+        
+
+        circle_marker_a140b2e697d51994400f30dae0fb785a.bindPopup(popup_080480732a09000976bf8faeae745666)
+        ;
+
+        
+    
+    
+            circle_marker_a140b2e697d51994400f30dae0fb785a.bindTooltip(
+                `<div>
+                     8.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_74d3fca9fde2119fd4e87f45d7390b67 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_76ba64739a745e1ff2309ff781badd55 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11e144030f1241036e476e10d6702801 = $(`<div id="html_11e144030f1241036e476e10d6702801" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 9.6 Tỷ</div>`)[0];
+                popup_76ba64739a745e1ff2309ff781badd55.setContent(html_11e144030f1241036e476e10d6702801);
+            
+        
+
+        circle_marker_74d3fca9fde2119fd4e87f45d7390b67.bindPopup(popup_76ba64739a745e1ff2309ff781badd55)
+        ;
+
+        
+    
+    
+            circle_marker_74d3fca9fde2119fd4e87f45d7390b67.bindTooltip(
+                `<div>
+                     9.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_178065fa1ca62d3342dcced4a68188a6 = L.circleMarker(
+                [21.0540621, 107.3984934],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_ee33b16736ab76263a178f5471f7a3f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f98d7989b066ef0acb4e28776640b609 = $(`<div id="html_f98d7989b066ef0acb4e28776640b609" style="width: 100.0%; height: 100.0%;"><b>Dự án Khu đô thị Phương Đông, Xã Đông Xá, Vân Đồn, Quảng Ninh</b><br>Giá: 9.4 Tỷ</div>`)[0];
+                popup_ee33b16736ab76263a178f5471f7a3f5.setContent(html_f98d7989b066ef0acb4e28776640b609);
+            
+        
+
+        circle_marker_178065fa1ca62d3342dcced4a68188a6.bindPopup(popup_ee33b16736ab76263a178f5471f7a3f5)
+        ;
+
+        
+    
+    
+            circle_marker_178065fa1ca62d3342dcced4a68188a6.bindTooltip(
+                `<div>
+                     9.4 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f74c9803d6eeda194b11bbb095dd0551 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_ee8668dd6e4773d3d61e7c7b3e12cd56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42133a946172595a2044ba4eefbd9ea6 = $(`<div id="html_42133a946172595a2044ba4eefbd9ea6" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 10.0 Tỷ</div>`)[0];
+                popup_ee8668dd6e4773d3d61e7c7b3e12cd56.setContent(html_42133a946172595a2044ba4eefbd9ea6);
+            
+        
+
+        circle_marker_f74c9803d6eeda194b11bbb095dd0551.bindPopup(popup_ee8668dd6e4773d3d61e7c7b3e12cd56)
+        ;
+
+        
+    
+    
+            circle_marker_f74c9803d6eeda194b11bbb095dd0551.bindTooltip(
+                `<div>
+                     10.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ed1d5cf7fa5c4402f8f78a6d2cd515b1 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_a2d0d743f8491a804a70808c9c7f3270 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_350fb941ae8e0790ad6f77ec22326388 = $(`<div id="html_350fb941ae8e0790ad6f77ec22326388" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 7.8 Tỷ</div>`)[0];
+                popup_a2d0d743f8491a804a70808c9c7f3270.setContent(html_350fb941ae8e0790ad6f77ec22326388);
+            
+        
+
+        circle_marker_ed1d5cf7fa5c4402f8f78a6d2cd515b1.bindPopup(popup_a2d0d743f8491a804a70808c9c7f3270)
+        ;
+
+        
+    
+    
+            circle_marker_ed1d5cf7fa5c4402f8f78a6d2cd515b1.bindTooltip(
+                `<div>
+                     7.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ce560e07593a553765533fce0ad523ca = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_cf0cb47742cbfdf6a26d5c52b0711b85 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45eacba4870fbe6ab162f9eba2a4b586 = $(`<div id="html_45eacba4870fbe6ab162f9eba2a4b586" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.7 Tỷ</div>`)[0];
+                popup_cf0cb47742cbfdf6a26d5c52b0711b85.setContent(html_45eacba4870fbe6ab162f9eba2a4b586);
+            
+        
+
+        circle_marker_ce560e07593a553765533fce0ad523ca.bindPopup(popup_cf0cb47742cbfdf6a26d5c52b0711b85)
+        ;
+
+        
+    
+    
+            circle_marker_ce560e07593a553765533fce0ad523ca.bindTooltip(
+                `<div>
+                     8.7 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f94eba14e66df02f775a92c6ba320c0c = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_ef67331b9214245d642b13058258b108 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eba3fbbca899ef84398ea94de1872a97 = $(`<div id="html_eba3fbbca899ef84398ea94de1872a97" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.45 Tỷ</div>`)[0];
+                popup_ef67331b9214245d642b13058258b108.setContent(html_eba3fbbca899ef84398ea94de1872a97);
+            
+        
+
+        circle_marker_f94eba14e66df02f775a92c6ba320c0c.bindPopup(popup_ef67331b9214245d642b13058258b108)
+        ;
+
+        
+    
+    
+            circle_marker_f94eba14e66df02f775a92c6ba320c0c.bindTooltip(
+                `<div>
+                     9.45 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_71c18ba86ff452edbac4ed42bb7f7fce = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_dd99c9bf8d8ceb1cd8c37d92fbed4626 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67a2bf80e6be690d77e4bf2c7b1679a3 = $(`<div id="html_67a2bf80e6be690d77e4bf2c7b1679a3" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 7.7 Tỷ</div>`)[0];
+                popup_dd99c9bf8d8ceb1cd8c37d92fbed4626.setContent(html_67a2bf80e6be690d77e4bf2c7b1679a3);
+            
+        
+
+        circle_marker_71c18ba86ff452edbac4ed42bb7f7fce.bindPopup(popup_dd99c9bf8d8ceb1cd8c37d92fbed4626)
+        ;
+
+        
+    
+    
+            circle_marker_71c18ba86ff452edbac4ed42bb7f7fce.bindTooltip(
+                `<div>
+                     7.7 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1e4821af0445aa0d7fd6dcc7b038f696 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_6d7bf5fae064c13bfc1b458aa41ad464 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcec0ed2616976c902d9a36ba48772d3 = $(`<div id="html_bcec0ed2616976c902d9a36ba48772d3" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.59 Tỷ</div>`)[0];
+                popup_6d7bf5fae064c13bfc1b458aa41ad464.setContent(html_bcec0ed2616976c902d9a36ba48772d3);
+            
+        
+
+        circle_marker_1e4821af0445aa0d7fd6dcc7b038f696.bindPopup(popup_6d7bf5fae064c13bfc1b458aa41ad464)
+        ;
+
+        
+    
+    
+            circle_marker_1e4821af0445aa0d7fd6dcc7b038f696.bindTooltip(
+                `<div>
+                     9.59 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_20789e3e462cd869a696bc0f1f309c3f = L.circleMarker(
+                [21.0847163, 105.8166344],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_e42fb061fdacef1152c01ab27dd5d267 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89be757d0afdcbc81ba5da7648927424 = $(`<div id="html_89be757d0afdcbc81ba5da7648927424" style="width: 100.0%; height: 100.0%;"><b>Đường An Dương Vương, Phường Phú Thượng, Tây Hồ, Hà Nội</b><br>Giá: 10.0 Tỷ</div>`)[0];
+                popup_e42fb061fdacef1152c01ab27dd5d267.setContent(html_89be757d0afdcbc81ba5da7648927424);
+            
+        
+
+        circle_marker_20789e3e462cd869a696bc0f1f309c3f.bindPopup(popup_e42fb061fdacef1152c01ab27dd5d267)
+        ;
+
+        
+    
+    
+            circle_marker_20789e3e462cd869a696bc0f1f309c3f.bindTooltip(
+                `<div>
+                     10.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_faa4e3d26e2111fbc420e4894782b490 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_5af7e5572d12ec2b191df15d8d59860e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c44a0a076501aa880db4c9aedd03052d = $(`<div id="html_c44a0a076501aa880db4c9aedd03052d" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.63 Tỷ</div>`)[0];
+                popup_5af7e5572d12ec2b191df15d8d59860e.setContent(html_c44a0a076501aa880db4c9aedd03052d);
+            
+        
+
+        circle_marker_faa4e3d26e2111fbc420e4894782b490.bindPopup(popup_5af7e5572d12ec2b191df15d8d59860e)
+        ;
+
+        
+    
+    
+            circle_marker_faa4e3d26e2111fbc420e4894782b490.bindTooltip(
+                `<div>
+                     8.63 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dbec1cf57b76edbf46bb057302ed1ed7 = L.circleMarker(
+                [21.0361576, 105.8015505],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_9bf8440bfe9e86e97a4e78500c6a1388 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41c2f976968844c0cc75f0323c8a91d3 = $(`<div id="html_41c2f976968844c0cc75f0323c8a91d3" style="width: 100.0%; height: 100.0%;"><b>Ngõ 132, Đường Cầu Giấy, Phường Quan Hoa, Cầu Giấy, Hà Nội</b><br>Giá: 7.5 Tỷ</div>`)[0];
+                popup_9bf8440bfe9e86e97a4e78500c6a1388.setContent(html_41c2f976968844c0cc75f0323c8a91d3);
+            
+        
+
+        circle_marker_dbec1cf57b76edbf46bb057302ed1ed7.bindPopup(popup_9bf8440bfe9e86e97a4e78500c6a1388)
+        ;
+
+        
+    
+    
+            circle_marker_dbec1cf57b76edbf46bb057302ed1ed7.bindTooltip(
+                `<div>
+                     7.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_daf8a6bfaa08687a0a12682584d32502 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_f159565c9db56a095f03ca3a6ac622a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5807c267efa4cde78bef14d874758ee3 = $(`<div id="html_5807c267efa4cde78bef14d874758ee3" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 8.5 Tỷ</div>`)[0];
+                popup_f159565c9db56a095f03ca3a6ac622a2.setContent(html_5807c267efa4cde78bef14d874758ee3);
+            
+        
+
+        circle_marker_daf8a6bfaa08687a0a12682584d32502.bindPopup(popup_f159565c9db56a095f03ca3a6ac622a2)
+        ;
+
+        
+    
+    
+            circle_marker_daf8a6bfaa08687a0a12682584d32502.bindTooltip(
+                `<div>
+                     8.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ee149ab08b7727be2a3ed81db8fe786f = L.circleMarker(
+                [20.9509887, 105.9449177],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_15d81080d11d8b493ce41aeda58b4bf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31e2af731a630e0ae13712805044c583 = $(`<div id="html_31e2af731a630e0ae13712805044c583" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Huyện Văn Giang, Hưng Yên</b><br>Giá: 8.1 Tỷ</div>`)[0];
+                popup_15d81080d11d8b493ce41aeda58b4bf5.setContent(html_31e2af731a630e0ae13712805044c583);
+            
+        
+
+        circle_marker_ee149ab08b7727be2a3ed81db8fe786f.bindPopup(popup_15d81080d11d8b493ce41aeda58b4bf5)
+        ;
+
+        
+    
+    
+            circle_marker_ee149ab08b7727be2a3ed81db8fe786f.bindTooltip(
+                `<div>
+                     8.1 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cbb21249246c4e103938f38160abefdc = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_3005cf848e586a5eaabb1618891e0136 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6b022091ebbb614d336145e530cf102 = $(`<div id="html_a6b022091ebbb614d336145e530cf102" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 9.0 Tỷ</div>`)[0];
+                popup_3005cf848e586a5eaabb1618891e0136.setContent(html_a6b022091ebbb614d336145e530cf102);
+            
+        
+
+        circle_marker_cbb21249246c4e103938f38160abefdc.bindPopup(popup_3005cf848e586a5eaabb1618891e0136)
+        ;
+
+        
+    
+    
+            circle_marker_cbb21249246c4e103938f38160abefdc.bindTooltip(
+                `<div>
+                     9.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_96652c18e46487ad38ac5793b745969f = L.circleMarker(
+                [21.0685408, 105.5455333],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_3f68f818aca43c17ab9c2437fdca386c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_356d7d97325752bca427c60f57e8983e = $(`<div id="html_356d7d97325752bca427c60f57e8983e" style="width: 100.0%; height: 100.0%;"><b>Xã Lại Thượng, Thạch Thất, Hà Nội</b><br>Giá: 7.8 Tỷ</div>`)[0];
+                popup_3f68f818aca43c17ab9c2437fdca386c.setContent(html_356d7d97325752bca427c60f57e8983e);
+            
+        
+
+        circle_marker_96652c18e46487ad38ac5793b745969f.bindPopup(popup_3f68f818aca43c17ab9c2437fdca386c)
+        ;
+
+        
+    
+    
+            circle_marker_96652c18e46487ad38ac5793b745969f.bindTooltip(
+                `<div>
+                     7.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_768975e3d54f89b00a6ac2430aeb13b4 = L.circleMarker(
+                [22.2065082, 104.963453],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_6df97e2a6ac09c715cbfe47690b888ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a9120eb762b9a49063547615fb4855b = $(`<div id="html_4a9120eb762b9a49063547615fb4855b" style="width: 100.0%; height: 100.0%;"><b>Dự án Sông Hồng Diamond City, Đường 379, Xã Yên Phú, Yên Mỹ, Hưng Yên</b><br>Giá: 6.5 Tỷ</div>`)[0];
+                popup_6df97e2a6ac09c715cbfe47690b888ab.setContent(html_4a9120eb762b9a49063547615fb4855b);
+            
+        
+
+        circle_marker_768975e3d54f89b00a6ac2430aeb13b4.bindPopup(popup_6df97e2a6ac09c715cbfe47690b888ab)
+        ;
+
+        
+    
+    
+            circle_marker_768975e3d54f89b00a6ac2430aeb13b4.bindTooltip(
+                `<div>
+                     6.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2617a79b05e1ba0da530dc14d543fa40 = L.circleMarker(
+                [21.0256875, 105.758816],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_1b7405848d7f726837fd35ca8ca5ebe7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1674e8f2bb04181d688dab97ca7d8e0 = $(`<div id="html_d1674e8f2bb04181d688dab97ca7d8e0" style="width: 100.0%; height: 100.0%;"><b>Đường Phú Mỹ, Phường Mỹ Đình 1, Nam Từ Liêm, Hà Nội.</b><br>Giá: 8.8 Tỷ</div>`)[0];
+                popup_1b7405848d7f726837fd35ca8ca5ebe7.setContent(html_d1674e8f2bb04181d688dab97ca7d8e0);
+            
+        
+
+        circle_marker_2617a79b05e1ba0da530dc14d543fa40.bindPopup(popup_1b7405848d7f726837fd35ca8ca5ebe7)
+        ;
+
+        
+    
+    
+            circle_marker_2617a79b05e1ba0da530dc14d543fa40.bindTooltip(
+                `<div>
+                     8.8 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbf75eefc9e94733dada9cdee912cb2c = L.circleMarker(
+                [20.9263129, 105.7609795],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_d8b38321eb6bfcd7fa6a42967e0314a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dde806fc34c2adde73d94f2509ee91cb = $(`<div id="html_dde806fc34c2adde73d94f2509ee91cb" style="width: 100.0%; height: 100.0%;"><b>Đường La Phù, Xã La Phù, Hoài Đức, Hà Nội</b><br>Giá: 3.85 Tỷ</div>`)[0];
+                popup_d8b38321eb6bfcd7fa6a42967e0314a8.setContent(html_dde806fc34c2adde73d94f2509ee91cb);
+            
+        
+
+        circle_marker_bbf75eefc9e94733dada9cdee912cb2c.bindPopup(popup_d8b38321eb6bfcd7fa6a42967e0314a8)
+        ;
+
+        
+    
+    
+            circle_marker_bbf75eefc9e94733dada9cdee912cb2c.bindTooltip(
+                `<div>
+                     3.85 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3560c4cd3d3278a74bedb5d8a88483d1 = L.circleMarker(
+                [21.0253406, 105.7974264],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_79c66d0fb648bdaeeb96a1327a4c0546 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f94743e76fab77de844e2160885d74c3 = $(`<div id="html_f94743e76fab77de844e2160885d74c3" style="width: 100.0%; height: 100.0%;"><b>Đường Nguyễn Khang, Phường Yên Hòa, Cầu Giấy, Hà Nội</b><br>Giá: 10.0 Tỷ</div>`)[0];
+                popup_79c66d0fb648bdaeeb96a1327a4c0546.setContent(html_f94743e76fab77de844e2160885d74c3);
+            
+        
+
+        circle_marker_3560c4cd3d3278a74bedb5d8a88483d1.bindPopup(popup_79c66d0fb648bdaeeb96a1327a4c0546)
+        ;
+
+        
+    
+    
+            circle_marker_3560c4cd3d3278a74bedb5d8a88483d1.bindTooltip(
+                `<div>
+                     10.0 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1e5f635156d1169bc2f484bcfbbbcef8 = L.circleMarker(
+                [20.9624811, 105.743952],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_74202496d95781dbded2d45c89719a29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec7fcfa18aea390a702e0f071d80cf41 = $(`<div id="html_ec7fcfa18aea390a702e0f071d80cf41" style="width: 100.0%; height: 100.0%;"><b>Yên Nghĩa, Hà Đông, Hà Nội</b><br>Giá: 2.9 Tỷ</div>`)[0];
+                popup_74202496d95781dbded2d45c89719a29.setContent(html_ec7fcfa18aea390a702e0f071d80cf41);
+            
+        
+
+        circle_marker_1e5f635156d1169bc2f484bcfbbbcef8.bindPopup(popup_74202496d95781dbded2d45c89719a29)
+        ;
+
+        
+    
+    
+            circle_marker_1e5f635156d1169bc2f484bcfbbbcef8.bindTooltip(
+                `<div>
+                     2.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_952de833237c9c3421d191b3b9517112 = L.circleMarker(
+                [20.936692, 105.7094257],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_0945549b5ec247307174ef4d912a47c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0efc6593a41dc1decf705602ad753e7 = $(`<div id="html_d0efc6593a41dc1decf705602ad753e7" style="width: 100.0%; height: 100.0%;"><b>Phụng Châu, Chương Mỹ, Hà Nội</b><br>Giá: 2.1 Tỷ</div>`)[0];
+                popup_0945549b5ec247307174ef4d912a47c6.setContent(html_d0efc6593a41dc1decf705602ad753e7);
+            
+        
+
+        circle_marker_952de833237c9c3421d191b3b9517112.bindPopup(popup_0945549b5ec247307174ef4d912a47c6)
+        ;
+
+        
+    
+    
+            circle_marker_952de833237c9c3421d191b3b9517112.bindTooltip(
+                `<div>
+                     2.1 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0aea2312fb4d5e3222c3c6a9b37a4d48 = L.circleMarker(
+                [22.2065082, 104.963453],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_c220fa22ec63be1c4d8e277f8efb3f7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b7335638687169a91bc7a84b2418646 = $(`<div id="html_0b7335638687169a91bc7a84b2418646" style="width: 100.0%; height: 100.0%;"><b>Dự án Sông Hồng Diamond City, Đường 379, Xã Yên Phú, Yên Mỹ, Hưng Yên</b><br>Giá: 6.6 Tỷ</div>`)[0];
+                popup_c220fa22ec63be1c4d8e277f8efb3f7a.setContent(html_0b7335638687169a91bc7a84b2418646);
+            
+        
+
+        circle_marker_0aea2312fb4d5e3222c3c6a9b37a4d48.bindPopup(popup_c220fa22ec63be1c4d8e277f8efb3f7a)
+        ;
+
+        
+    
+    
+            circle_marker_0aea2312fb4d5e3222c3c6a9b37a4d48.bindTooltip(
+                `<div>
+                     6.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ea9bb4052feb4d3b840a35e55224f3be = L.circleMarker(
+                [22.2065082, 104.963453],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_2268354863a0f15603ff3141fdb24266 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bbfabd8db4d09dbd5075311515a9c1bb = $(`<div id="html_bbfabd8db4d09dbd5075311515a9c1bb" style="width: 100.0%; height: 100.0%;"><b>Dự án Sông Hồng Diamond City, Đường 379, Xã Yên Phú, Yên Mỹ, Hưng Yên</b><br>Giá: 6.7 Tỷ</div>`)[0];
+                popup_2268354863a0f15603ff3141fdb24266.setContent(html_bbfabd8db4d09dbd5075311515a9c1bb);
+            
+        
+
+        circle_marker_ea9bb4052feb4d3b840a35e55224f3be.bindPopup(popup_2268354863a0f15603ff3141fdb24266)
+        ;
+
+        
+    
+    
+            circle_marker_ea9bb4052feb4d3b840a35e55224f3be.bindTooltip(
+                `<div>
+                     6.7 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9eab2e72af0dc945c22bd8d531f65f39 = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_995f0d240ef9152818a04a3e2b4b4b7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_911e3b42d464de3eb2fe32b1c9301991 = $(`<div id="html_911e3b42d464de3eb2fe32b1c9301991" style="width: 100.0%; height: 100.0%;"><b>Dự án The Crown - Vinhomes Ocean Park 3, Xã Nghĩa Trụ, Văn Giang, Hưng Yên</b><br>Giá: 8.15 Tỷ</div>`)[0];
+                popup_995f0d240ef9152818a04a3e2b4b4b7b.setContent(html_911e3b42d464de3eb2fe32b1c9301991);
+            
+        
+
+        circle_marker_9eab2e72af0dc945c22bd8d531f65f39.bindPopup(popup_995f0d240ef9152818a04a3e2b4b4b7b)
+        ;
+
+        
+    
+    
+            circle_marker_9eab2e72af0dc945c22bd8d531f65f39.bindTooltip(
+                `<div>
+                     8.15 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f517dbb76a9c19640a502c017bba629f = L.circleMarker(
+                [21.069249, 105.7859403],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_32aafc0919c6c9a69a02149ef8d87462 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fcf940ac825417cf169f627198b97a10 = $(`<div id="html_fcf940ac825417cf169f627198b97a10" style="width: 100.0%; height: 100.0%;"><b>Ngõ 401, Đường Xuân Đỉnh, Phường Xuân Đỉnh, Bắc Từ Liêm, Hà Nội</b><br>Giá: 7.6 Tỷ</div>`)[0];
+                popup_32aafc0919c6c9a69a02149ef8d87462.setContent(html_fcf940ac825417cf169f627198b97a10);
+            
+        
+
+        circle_marker_f517dbb76a9c19640a502c017bba629f.bindPopup(popup_32aafc0919c6c9a69a02149ef8d87462)
+        ;
+
+        
+    
+    
+            circle_marker_f517dbb76a9c19640a502c017bba629f.bindTooltip(
+                `<div>
+                     7.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_23bb2aa5f25617a63e216dd3a176fde7 = L.circleMarker(
+                [21.0341237, 105.8058112],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_b905b95feaa6e33d5e3c64221c7bb682 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13cf513aa3dc9dcc15cdd4498b49c4ad = $(`<div id="html_13cf513aa3dc9dcc15cdd4498b49c4ad" style="width: 100.0%; height: 100.0%;"><b>Đường Đào Tấn, Phường Cống Vị, Ba Đình, Hà Nội</b><br>Giá: 9.5 Tỷ</div>`)[0];
+                popup_b905b95feaa6e33d5e3c64221c7bb682.setContent(html_13cf513aa3dc9dcc15cdd4498b49c4ad);
+            
+        
+
+        circle_marker_23bb2aa5f25617a63e216dd3a176fde7.bindPopup(popup_b905b95feaa6e33d5e3c64221c7bb682)
+        ;
+
+        
+    
+    
+            circle_marker_23bb2aa5f25617a63e216dd3a176fde7.bindTooltip(
+                `<div>
+                     9.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_64da02834f1baa4baa90e770c2d59a59 = L.circleMarker(
+                [21.0110935, 105.8213374],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_b4b22361712ae1193b27316ae9ce47d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad089eb19b74a42522128f025b276371 = $(`<div id="html_ad089eb19b74a42522128f025b276371" style="width: 100.0%; height: 100.0%;"><b>Phố Thái Hà, Phường Trung Liệt, Đống Đa, Hà Nội</b><br>Giá: 7.65 Tỷ</div>`)[0];
+                popup_b4b22361712ae1193b27316ae9ce47d6.setContent(html_ad089eb19b74a42522128f025b276371);
+            
+        
+
+        circle_marker_64da02834f1baa4baa90e770c2d59a59.bindPopup(popup_b4b22361712ae1193b27316ae9ce47d6)
+        ;
+
+        
+    
+    
+            circle_marker_64da02834f1baa4baa90e770c2d59a59.bindTooltip(
+                `<div>
+                     7.65 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f6b6be1d280e088d463c42efafe535dc = L.circleMarker(
+                [21.1882864, 105.711971],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_1b45aac7242fe54107be96c23825e960 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a60c29badb9a0a48742b10db280ae651 = $(`<div id="html_a60c29badb9a0a48742b10db280ae651" style="width: 100.0%; height: 100.0%;"><b>Dự án HUD Me Linh Central, Xã Thanh Lâm, Mê Linh, Hà Nội</b><br>Giá: 8.4 Tỷ</div>`)[0];
+                popup_1b45aac7242fe54107be96c23825e960.setContent(html_a60c29badb9a0a48742b10db280ae651);
+            
+        
+
+        circle_marker_f6b6be1d280e088d463c42efafe535dc.bindPopup(popup_1b45aac7242fe54107be96c23825e960)
+        ;
+
+        
+    
+    
+            circle_marker_f6b6be1d280e088d463c42efafe535dc.bindTooltip(
+                `<div>
+                     8.4 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c8edc8cf34cb9dca6f3d3c907abb2729 = L.circleMarker(
+                [21.0044709, 105.8048018],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_38e2c7416e3cf909dab2c73590fc539d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d2eadd8d7ee6c646ed4ad69076fb9ee = $(`<div id="html_5d2eadd8d7ee6c646ed4ad69076fb9ee" style="width: 100.0%; height: 100.0%;"><b>Đường Nguyễn Trãi, Phường Nhân Chính, Thanh Xuân, Hà Nội</b><br>Giá: 8.9 Tỷ</div>`)[0];
+                popup_38e2c7416e3cf909dab2c73590fc539d.setContent(html_5d2eadd8d7ee6c646ed4ad69076fb9ee);
+            
+        
+
+        circle_marker_c8edc8cf34cb9dca6f3d3c907abb2729.bindPopup(popup_38e2c7416e3cf909dab2c73590fc539d)
+        ;
+
+        
+    
+    
+            circle_marker_c8edc8cf34cb9dca6f3d3c907abb2729.bindTooltip(
+                `<div>
+                     8.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a0353602cddaf6106cce3ca41f25a4e4 = L.circleMarker(
+                [21.0023029, 105.7633439],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_fbec270c969d77c9d5a321a9ce79a0c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72e95dd45ea88cfe706930f59455aad5 = $(`<div id="html_72e95dd45ea88cfe706930f59455aad5" style="width: 100.0%; height: 100.0%;"><b>Đường Quang Tiến, Phường Đại Mỗ, Nam Từ Liêm, Hà Nội.</b><br>Giá: 5.6 Tỷ</div>`)[0];
+                popup_fbec270c969d77c9d5a321a9ce79a0c9.setContent(html_72e95dd45ea88cfe706930f59455aad5);
+            
+        
+
+        circle_marker_a0353602cddaf6106cce3ca41f25a4e4.bindPopup(popup_fbec270c969d77c9d5a321a9ce79a0c9)
+        ;
+
+        
+    
+    
+            circle_marker_a0353602cddaf6106cce3ca41f25a4e4.bindTooltip(
+                `<div>
+                     5.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f2e20342833ff16c36b88e07eab75cbd = L.circleMarker(
+                [22.2065082, 104.963453],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_169ab5c3f986fa6fcda5d8bd2d5acb01 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f6c752084285dbdfd02d24d87aa1612 = $(`<div id="html_9f6c752084285dbdfd02d24d87aa1612" style="width: 100.0%; height: 100.0%;"><b>Dự án Sông Hồng Diamond City, Đường 379, Xã Yên Phú, Yên Mỹ, Hưng Yên</b><br>Giá: 6.6 Tỷ</div>`)[0];
+                popup_169ab5c3f986fa6fcda5d8bd2d5acb01.setContent(html_9f6c752084285dbdfd02d24d87aa1612);
+            
+        
+
+        circle_marker_f2e20342833ff16c36b88e07eab75cbd.bindPopup(popup_169ab5c3f986fa6fcda5d8bd2d5acb01)
+        ;
+
+        
+    
+    
+            circle_marker_f2e20342833ff16c36b88e07eab75cbd.bindTooltip(
+                `<div>
+                     6.6 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_91ae32e5d594404090b232e1ffdb4355 = L.circleMarker(
+                [20.9782225, 105.7911781],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_41fddd42e5f718b62aaaa9b9408bd0a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c893299e1ddccde74a5b5afc55f32341 = $(`<div id="html_c893299e1ddccde74a5b5afc55f32341" style="width: 100.0%; height: 100.0%;"><b>Đường Mỗ Lao, Phường Văn Quán, Hà Đông, Hà Nội</b><br>Giá: 4.95 Tỷ</div>`)[0];
+                popup_41fddd42e5f718b62aaaa9b9408bd0a8.setContent(html_c893299e1ddccde74a5b5afc55f32341);
+            
+        
+
+        circle_marker_91ae32e5d594404090b232e1ffdb4355.bindPopup(popup_41fddd42e5f718b62aaaa9b9408bd0a8)
+        ;
+
+        
+    
+    
+            circle_marker_91ae32e5d594404090b232e1ffdb4355.bindTooltip(
+                `<div>
+                     4.95 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b6555af3ab4ef9fab6b77afa4b2240de = L.circleMarker(
+                [20.962785, 105.7688377],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_574e1a6f788659e04cf87ef77970af8a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f334e0100848080a6b28cff992ae548b = $(`<div id="html_f334e0100848080a6b28cff992ae548b" style="width: 100.0%; height: 100.0%;"><b>Dự án Thanh Hà Mường Thanh, Phường Kiến Hưng, Hà Đông, Hà Nội</b><br>Giá: 7.5 Tỷ</div>`)[0];
+                popup_574e1a6f788659e04cf87ef77970af8a.setContent(html_f334e0100848080a6b28cff992ae548b);
+            
+        
+
+        circle_marker_b6555af3ab4ef9fab6b77afa4b2240de.bindPopup(popup_574e1a6f788659e04cf87ef77970af8a)
+        ;
+
+        
+    
+    
+            circle_marker_b6555af3ab4ef9fab6b77afa4b2240de.bindTooltip(
+                `<div>
+                     7.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e97430ff7e0afdb5ab1bc976b01bb3eb = L.circleMarker(
+                [20.9624811, 105.743952],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_86ec0109c2a8696b2a15764ebf2b1ca8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9818bb61526e11f2213925a49dffe43 = $(`<div id="html_d9818bb61526e11f2213925a49dffe43" style="width: 100.0%; height: 100.0%;"><b>Đường Tố Hữu, Phường Yên Nghĩa, Hà Đông, Hà Nội</b><br>Giá: 2.9 Tỷ</div>`)[0];
+                popup_86ec0109c2a8696b2a15764ebf2b1ca8.setContent(html_d9818bb61526e11f2213925a49dffe43);
+            
+        
+
+        circle_marker_e97430ff7e0afdb5ab1bc976b01bb3eb.bindPopup(popup_86ec0109c2a8696b2a15764ebf2b1ca8)
+        ;
+
+        
+    
+    
+            circle_marker_e97430ff7e0afdb5ab1bc976b01bb3eb.bindTooltip(
+                `<div>
+                     2.9 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_11f25a104ef28008e384f8f0c6e3984a = L.circleMarker(
+                [20.9352646, 105.9604719],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_0110a4b80c300fc3545f6424237f9499 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40662a19e1c3cfab835702c740194094 = $(`<div id="html_40662a19e1c3cfab835702c740194094" style="width: 100.0%; height: 100.0%;"><b>Dự án The Empire - Vinhomes Ocean Park 2, Xã Long Hưng, Văn Giang, Hưng Yên</b><br>Giá: 7.5 Tỷ</div>`)[0];
+                popup_0110a4b80c300fc3545f6424237f9499.setContent(html_40662a19e1c3cfab835702c740194094);
+            
+        
+
+        circle_marker_11f25a104ef28008e384f8f0c6e3984a.bindPopup(popup_0110a4b80c300fc3545f6424237f9499)
+        ;
+
+        
+    
+    
+            circle_marker_11f25a104ef28008e384f8f0c6e3984a.bindTooltip(
+                `<div>
+                     7.5 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a12786a00290244ab72eccd39e8c7ee8 = L.circleMarker(
+                [21.0165632, 105.7948257],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_72fe92a8b4534102a3f63bdffcb9e877);
+        
+    
+        var popup_9cdde84911ed7889506f797fa566238d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4d213533be6514d48edc7537b5730e9 = $(`<div id="html_e4d213533be6514d48edc7537b5730e9" style="width: 100.0%; height: 100.0%;"><b>Phố Trung Kính, Phường Trung Hòa, Cầu Giấy, Hà Nội</b><br>Giá: 6.85 Tỷ</div>`)[0];
+                popup_9cdde84911ed7889506f797fa566238d.setContent(html_e4d213533be6514d48edc7537b5730e9);
+            
+        
+
+        circle_marker_a12786a00290244ab72eccd39e8c7ee8.bindPopup(popup_9cdde84911ed7889506f797fa566238d)
+        ;
+
+        
+    
+    
+            circle_marker_a12786a00290244ab72eccd39e8c7ee8.bindTooltip(
+                `<div>
+                     6.85 Tỷ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
