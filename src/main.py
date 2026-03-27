@@ -1,135 +1,110 @@
-from fastapi import FastAPI
-from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel
-import pandas as pd
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel, Field
 import joblib
+import json
+import pandas as pd
 import os
-import uvicorn
+from fastapi.middleware.cors import CORSMiddleware
 
-# Khởi tạo ứng dụng FastAPI
 app = FastAPI(
-    title="Hoàng Tuấn KGS Real Estate Valuation API",
-    description="API dự đoán giá nhà/đất nền dựa trên mô hình Random Forest",
+    title="KGS Real Estate Valuation API",
+    description="API định giá bất động sản tích hợp MLOps",
     version="1.0.0"
 )
 
-# Cấu hình CORS để cho phép Frontend/Backend khác (.NET Core, React, v.v.) gọi API
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Trong production nên giới hạn domain cụ thể
+    allow_origins=["*"],  # Cho phép mọi Frontend gọi tới (Khi lên thực tế sẽ thay bằng domain thật)
     allow_credentials=True,
-    allow_methods=["*"],
+    allow_methods=["*"],  # Cho phép mọi method (POST, GET...)
     allow_headers=["*"],
 )
 
+# 1. KHAI BÁO ĐƯỜNG DẪN TỚI THƯ MỤC MODELS CỦA BẠN
+MODEL_PATH = "d:/Project_KGS/models/KGS_version3.pkl"
+DICT_PATH = "d:/Project_KGS/models/KGS_version3_neighborhood_dict.json"
 
-# LOAD MODELS (Tải các mô hình đã huấn luyện)
-
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_DIR = os.path.join(BASE_DIR, '..', 'models') 
-
+# 2. NẠP MÔ HÌNH VÀ TỪ ĐIỂN VÀO RAM KHI KHỞI ĐỘNG SERVER
 try:
-    rf_model = joblib.load(os.path.join(MODEL_DIR, 'rf_model_ver2.pkl'))
-    kmeans = joblib.load(os.path.join(MODEL_DIR, 'kmeans_model_ver2.pkl'))
-    model_columns = joblib.load(os.path.join(MODEL_DIR, 'model_columns_ver2.pkl'))
-    print("✅ Đã load thành công toàn bộ mô hình AI!")
+    if not os.path.exists(MODEL_PATH) or not os.path.exists(DICT_PATH):
+        raise FileNotFoundError("Không tìm thấy file model hoặc json. Hãy kiểm tra lại đường dẫn!")
+        
+    model_pipeline = joblib.load(MODEL_PATH)
+    
+    with open(DICT_PATH, "r", encoding="utf-8") as f:
+        neighborhood_cache = json.load(f)
+        
+    print("✅ Đã nạp thành công Model và Từ điển JSON vào RAM!")
 except Exception as e:
-    print(f"❌ Lỗi khi load mô hình: {e}")
-    print("Vui lòng kiểm tra lại đường dẫn thư mục 'models' và tên các file .pkl")
+    print(f"❌ Lỗi khởi tạo: {e}")
 
+# 3. ĐỊNH NGHĨA CẤU TRÚC DỮ LIỆU ĐẦU VÀO (JSON payload từ React gửi lên)
+class HouseRequest(BaseModel):
+    city: str = Field(..., example="Hồ Chí Minh")
+    district: str = Field(..., example="Gò Vấp")
+    ward: str = Field(..., example="Phường 11")
+    
+    area: float = Field(..., example=54.0)
+    frontage: float = Field(..., example=4.0)
+    accessRoad: float = Field(..., example=3.5)
+    floors: float = Field(..., example=2.0)
+    bedrooms: float = Field(..., example=2.0)
+    bathrooms: float = Field(..., example=3.0)
+    houseDirection: str = Field(..., example="Tây - Nam")
+    legalStatus: str = Field(..., example="Have certificate")
+    furnitureState: str = Field(..., example="Full")
+    propertyType: str = Field(..., example="House")
 
-class HouseData(BaseModel):
-    Area: float
-    Frontage: float
-    Access_Road: float
-    Floors: float
-    Bedrooms: float
-    Bathrooms: float
-    Latitude: float
-    Longitude: float
-    House_direction: str
-    Balcony_direction: str
-    Legal_status: str
-    Furniture_state: str
-    City: str
-    Property_Type: str
+# 4. LOGIC FALLBACK 4 CẤP ĐỘ (Rớt mạng an toàn)
+def get_neighborhood_index(city: str, district: str, ward: str) -> float:
+    ward_key = f"{city}_{district}_{ward}"
+    district_key = f"{city}_{district}"
 
+    if ward_key in neighborhood_cache.get("wards", {}):
+        return neighborhood_cache["wards"][ward_key]
+    elif district_key in neighborhood_cache.get("districts", {}):
+        return neighborhood_cache["districts"][district_key]
+    elif city in neighborhood_cache.get("cities", {}):
+        return neighborhood_cache["cities"][city]
+    else:
+        return neighborhood_cache.get("global_mean", 0.0)
 
+# 5. ENDPOINT DỰ ĐOÁN CHÍNH
 @app.post("/predict")
-def predict_price(data: HouseData):
-   
-    is_house = 1 if data.Property_Type == 'House' else 0
-    floors = 0.0 if data.Property_Type == 'Land' else data.Floors
-    bedrooms = 0.0 if data.Property_Type == 'Land' else data.Bedrooms
-    bathrooms = 0.0 if data.Property_Type == 'Land' else data.Bathrooms
-    
-    
-    furniture_state = 'Not_Applicable' if data.Property_Type == 'Land' else data.Furniture_state
-    furniture_mapping = {'Full': 3, 'Basic': 2, 'Not_Specified': 1, 'Not_Applicable': 0}
-    furniture_score = furniture_mapping.get(furniture_state, 1) 
-    
-
-    legal_mapping = {'Have certificate': 3, 'Sale contract': 2, 'Not_Specified': 1}
-    legal_score = legal_mapping.get(data.Legal_status, 1)
-    
-  
-    def group_direction(direction):
-        d = str(direction).lower().strip().replace(' ', '').replace('-', '')
-        if d in ['south', 'southeast', 'east', 'đông', 'nam', 'đôngnam']: return 'Cool'
-        elif d in ['west', 'northwest', 'southwest', 'tây', 'tâybắc', 'tâynam']: return 'Hot'
-        elif d in ['north', 'northeast', 'bắc', 'đôngbắc']: return 'Neutral'
-        else: return 'Unknown'
+async def predict_price(house: HouseRequest):
+    try:
+        # A. Tính toán Neighborhood_Value_Index
+        nh_index = get_neighborhood_index(house.city, house.district, house.ward)
         
-    house_group = group_direction(data.House_direction)
-    balcony_group = group_direction(data.Balcony_direction)
+        # B. Map dữ liệu từ API thành DataFrame với tên cột chuẩn xác 100% như lúc Train
+        input_data = pd.DataFrame([{
+            "Area": house.area,
+            "Frontage": house.frontage,
+            "Access Road": house.accessRoad,
+            "Floors": house.floors,
+            "Bedrooms": house.bedrooms,
+            "Bathrooms": house.bathrooms,
+            "Neighborhood_Value_Index": nh_index,
+            "City": house.city,
+            "House direction": house.houseDirection,
+            "Legal status": house.legalStatus,
+            "Furniture state": house.furnitureState,
+            "Property_Type": house.propertyType
+        }])
 
+        # C. Thực hiện dự đoán
+        prediction = model_pipeline.predict(input_data)
+        predicted_price = float(prediction[0])
 
-    coords_df = pd.DataFrame([[data.Latitude, data.Longitude]], columns=['Latitude', 'Longitude'])
-    cluster = kmeans.predict(coords_df)[0]
-    
-   
-    input_dict = {
-        'Area': data.Area,
-        'Frontage': data.Frontage,
-        'Access Road': data.Access_Road, 
-        'Floors': floors,
-        'Bedrooms': bedrooms,
-        'Bathrooms': bathrooms,
-        'Latitude': data.Latitude,
-        'Longitude': data.Longitude,
-        'is_House': is_house,
-        'furniture_score': furniture_score,
-        'legal_score': legal_score,
-        'Neighborhood_Cluster': cluster,
-        
-        # Tạo trực tiếp các cột Dummy (One-Hot) cho Hướng
-        'balcony_Cool': 1 if balcony_group == 'Cool' else 0,
-        'balcony_Hot': 1 if balcony_group == 'Hot' else 0,
-        'balcony_Neutral': 1 if balcony_group == 'Neutral' else 0,
-        'balcony_Unknown': 1 if balcony_group == 'Unknown' else 0,
-        'house_Cool': 1 if house_group == 'Cool' else 0,
-        'house_Hot': 1 if house_group == 'Hot' else 0,
-        'house_Neutral': 1 if house_group == 'Neutral' else 0,
-        'house_Unknown': 1 if house_group == 'Unknown' else 0,
-    }
-    
-    input_df = pd.DataFrame([input_dict])
-    
-    
-    input_final = input_df.reindex(columns=model_columns, fill_value=0)
-    
-    # Dự đoán (trả về array nên lấy phần tử [0])
-    predicted_price = rf_model.predict(input_final)[0]
-    
-    # Trả về kết quả JSON
-    return {
-        "status": "success",
-        "input_property_type": data.Property_Type,
-        "predicted_price_billion_vnd": round(predicted_price, 3),
-        "neighborhood_cluster_id": int(cluster)
-    }
+        # D. Trả kết quả về cho Frontend
+        return {
+            "status": "success",
+            "data": {
+                "predicted_price_billion_vnd": round(predicted_price, 2),
+                "applied_neighborhood_index": round(nh_index, 2)
+            },
+            "message": "Định giá thành công"
+        }
 
-
-if __name__ == "__main__":
-    print("🚀 Đang khởi động KGS Real Estate API...")
-    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Lỗi hệ thống: {str(e)}")
