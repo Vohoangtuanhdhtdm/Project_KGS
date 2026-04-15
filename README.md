@@ -1,74 +1,79 @@
-# Data Project Template
+# 🏠 KGS Application – Real Estate Platform
 
-<a target="_blank" href="https://datalumina.com/">
-    <img src="https://img.shields.io/badge/Datalumina-Project%20Template-2856f7" alt="Datalumina Project" />
-</a>
+A full-stack real estate system designed to support property management, valuation, and user interaction. The project leverages modern backend and frontend technologies to deliver a scalable and maintainable solution.
 
-## Cookiecutter Data Science
-This project template is a simplified version of the [Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org) template, created to suit the needs of Datalumina and made available as a GitHub template.
+---
 
-## Adjusting .gitignore
+## 🚀 Project Overview
 
-Ensure you adjust the `.gitignore` file according to your project needs. For example, since this is a template, the `/data/` folder is commented out and data will not be exlucded from source control:
+KGS Application is a web-based platform that allows users to:
+- Browse and manage real estate listings
+- Perform property valuation
+- Interact with a structured backend API
+- Experience a responsive and user-friendly interface
 
-```plaintext
-# exclude data from source control by default
-# /data/
-```
+This project is divided into three main components:
+---
 
-Typically, you want to exclude this folder if it contains either sensitive data that you do not want to add to version control or large files.
+### 🔹 Machine Learning Service – Project KGS
+**Repo:** This Repository
 
-## Duplicating the .env File
-To set up your environment variables, you need to duplicate the `.env.example` file and rename it to `.env`. You can do this manually or using the following terminal command:
+#### 📖 Description
+ML module responsible for generating real estate valuation using:
+- Ensemble learning (XGboost, Ramdom Forest,...)
+- Feature Engineering
 
-```bash
-cp .env.example .env # Linux, macOS, Git Bash, WSL
-copy .env.example .env # Windows Command Prompt
-```
+#### ⚙️ Tech Stack
+- Python
+- Scikit-learn
+- Pandas, NumPy
 
-This command creates a copy of `.env.example` and names it `.env`, allowing you to configure your environment variables specific to your setup.
+#### 🧠 Functionality
+- Real estate valuation achieved 70.7% R square
 
+---
 
-## Project Organization
+## 🔧 Backend – KGS API
 
-```
-├── LICENSE            <- Open-source license if one is chosen
-├── README.md          <- The top-level README for developers using this project
-├── data
-│   ├── external       <- Data from third party sources
-│   ├── interim        <- Intermediate data that has been transformed
-│   ├── processed      <- The final, canonical data sets for modeling
-│   └── raw            <- The original, immutable data dump
-│
-├── models             <- Trained and serialized models, model predictions, or model summaries
-│
-├── notebooks          <- Jupyter notebooks. Naming convention is a number (for ordering),
-│                         the creator's initials, and a short `-` delimited description, e.g.
-│                         `1.0-jqp-initial-data-exploration`
-│
-├── references         <- Data dictionaries, manuals, and all other explanatory materials
-│
-├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
-│   └── figures        <- Generated graphics and figures to be used in reporting
-│
-└── src                         <- Source code for this project
-    │
-    ├── __init__.py             <- Makes src a Python module
-    │
-    ├── config.py               <- Store useful variables and configuration
-    │
-    ├── dataset.py              <- Scripts to download or generate data
-    │
-    ├── features.py             <- Code to create features for modeling
-    │
-    │    
-    ├── modeling                
-    │   ├── __init__.py 
-    │   ├── predict.py          <- Code to run model inference with trained models          
-    │   └── train.py            <- Code to train models
-    │
-    ├── plots.py                <- Code to create visualizations 
-    │
-    └── services                <- Service classes to connect with external platforms, tools, or APIs
-        └── __init__.py 
-```# Project_KGS
+🔗 Repository: https://github.com/Vohoangtuanhdhtdm/kgs-api.git
+
+### 📌 Description
+The backend is built as a RESTful API that handles business logic, authentication, and data processing.
+
+### ⚙️ Technologies
+- ASP.NET Core Web API
+- Entity Framework Core
+- PostgreSQL
+- JWT Authentication
+- RESTful architecture
+
+### ✨ Features
+- User authentication & authorization (JWT)
+- Role-based access control (Admin/User)
+- Property management (CRUD operations)
+- Integration with external valuation services
+- Scalable and clean architecture design
+
+---
+
+## 🎨 Frontend – KGS Connect
+
+🔗 Repository: https://github.com/Vohoangtuanhdhtdm/kgs-connect.git
+
+### 📌 Description
+The frontend provides an intuitive UI for users to interact with the system.
+
+### ⚙️ Technologies
+- ReactJS
+- Tailwind CSS (or your styling framework if applicable)
+- Axios for API communication
+
+### ✨ Features
+- Responsive UI/UX design
+- Property listing and search
+- User authentication interface
+- API integration with backend services
+
+---
+
+## 🔗 System Architecture
